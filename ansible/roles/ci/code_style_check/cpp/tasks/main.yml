@@ -16,7 +16,7 @@
 # Playbook for C++ code style check
 
 - name: Run project-specific CI checks
-  shelll: python run_ci.py
+  shell: python run_ci.py
   args:
     chdir: "{{ repo_sources_path }}"
     executable: /bin/bash
